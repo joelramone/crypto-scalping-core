@@ -1,10 +1,144 @@
 {
-  "as_of_exclusive": "2026-11-21",
+  "as_of_exclusive": "2026-12-03",
   "daily": {
-    "BTCUSDT": [],
-    "ETHUSDT": []
+    "BTCUSDT": [
+      {
+        "buy_and_hold": 0.02044593073188461,
+        "date": "2026-11-21",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": 0.01752547255885406,
+        "date": "2026-11-22",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": -2.7745548512037033e-06,
+        "date": "2026-11-23",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": -0.02348455025646745,
+        "date": "2026-11-24",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": 0.010462628693675535,
+        "date": "2026-11-25",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": 0.0019712858513347697,
+        "date": "2026-11-26",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": -0.010797465316147115,
+        "date": "2026-11-27",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": -0.009174425221659122,
+        "date": "2026-11-28",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": 0.010773859109155737,
+        "date": "2026-11-29",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": -0.006669386076554762,
+        "date": "2026-11-30",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": 0.001401545340033783,
+        "date": "2026-12-01",
+        "position": 0.0,
+        "strategy": 0.0
+      }
+    ],
+    "ETHUSDT": [
+      {
+        "buy_and_hold": 0.03751888361776856,
+        "date": "2026-11-21",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": 0.02297077633155764,
+        "date": "2026-11-22",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": -0.007962466798891232,
+        "date": "2026-11-23",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": -0.017835742805198174,
+        "date": "2026-11-24",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": 0.007469793464674801,
+        "date": "2026-11-25",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": -0.001654210852804927,
+        "date": "2026-11-26",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": -0.01619670384945404,
+        "date": "2026-11-27",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": -0.009076800923920825,
+        "date": "2026-11-28",
+        "position": 0.0,
+        "strategy": -0.0
+      },
+      {
+        "buy_and_hold": 0.0053478532709314575,
+        "date": "2026-11-29",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": 0.005615263857022157,
+        "date": "2026-11-30",
+        "position": 0.0,
+        "strategy": 0.0
+      },
+      {
+        "buy_and_hold": -0.0011888321825277437,
+        "date": "2026-12-01",
+        "position": 0.0,
+        "strategy": -0.0
+      }
+    ]
   },
-  "forward_days": 0,
+  "forward_days": 11,
   "forward_start": "2026-11-21",
   "frozen": {
     "fee_rate": 0.001,
@@ -14,22 +148,66 @@
       200
     ]
   },
-  "generated_at_utc": "2026-11-21T15:42:09+00:00",
+  "generated_at_utc": "2026-12-03T06:06:21+00:00",
   "hypothesis_id": "HYP-DAILY-TREND-BTC-FWD-001",
   "results": {
     "BTCUSDT": {
-      "average_position": null,
-      "buy_and_hold": null,
+      "average_position": 0.0,
+      "buy_and_hold": {
+        "annualized_volatility": 0.25195653002718943,
+        "cagr": null,
+        "calmar": null,
+        "days": 11,
+        "end": "2026-12-01 00:00:00+00:00",
+        "max_drawdown": -0.03097300864078012,
+        "note": "Sharpe and CAGR not reported before 30 days",
+        "sharpe": null,
+        "start": "2026-11-21 00:00:00+00:00",
+        "total_return": 0.011642908614127423
+      },
       "current_position_for_next_open": 0.0,
-      "last_close_date": "2026-11-20",
-      "strategy": null
+      "last_close_date": "2026-12-02",
+      "strategy": {
+        "annualized_volatility": 0.0,
+        "cagr": null,
+        "calmar": null,
+        "days": 11,
+        "end": "2026-12-01 00:00:00+00:00",
+        "max_drawdown": 0.0,
+        "note": "Sharpe and CAGR not reported before 30 days",
+        "sharpe": null,
+        "start": "2026-11-21 00:00:00+00:00",
+        "total_return": 0.0
+      }
     },
     "ETHUSDT": {
-      "average_position": null,
-      "buy_and_hold": null,
+      "average_position": 0.0,
+      "buy_and_hold": {
+        "annualized_volatility": 0.31536425308723565,
+        "cagr": null,
+        "calmar": null,
+        "days": 11,
+        "end": "2026-12-01 00:00:00+00:00",
+        "max_drawdown": -0.0446257698597724,
+        "note": "Sharpe and CAGR not reported before 30 days",
+        "sharpe": null,
+        "start": "2026-11-21 00:00:00+00:00",
+        "total_return": 0.023916074367788198
+      },
       "current_position_for_next_open": 0.0,
-      "last_close_date": "2026-11-20",
-      "strategy": null
+      "last_close_date": "2026-12-02",
+      "strategy": {
+        "annualized_volatility": 0.0,
+        "cagr": null,
+        "calmar": null,
+        "days": 11,
+        "end": "2026-12-01 00:00:00+00:00",
+        "max_drawdown": 0.0,
+        "note": "Sharpe and CAGR not reported before 30 days",
+        "sharpe": null,
+        "start": "2026-11-21 00:00:00+00:00",
+        "total_return": 0.0
+      }
     }
   },
   "verdict": "FORWARD_IN_PROGRESS",
